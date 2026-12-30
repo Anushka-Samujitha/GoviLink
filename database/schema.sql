@@ -1,0 +1,7 @@
+CREATE DATABASE IF NOT EXISTS govilink_db
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE govilink_db;
+
+SELECT DATABASE();
