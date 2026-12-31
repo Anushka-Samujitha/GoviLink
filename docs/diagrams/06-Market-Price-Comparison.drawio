@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="rzV7Dkle7gCxFxz_8pFl" name="Page-1">
+    <mxGraphModel dx="1561" dy="994" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" parent="1" style="rounded=0;strokeColor=#35675D;strokeWidth=2;fillColor=#FFFFFF;locked=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="950" width="1048" x="204" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="head" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#163342;fontSize=28;fontStyle=1;fontFamily=Arial;" value="GoviLink   /   Market price comparison" vertex="1">
+          <mxGeometry height="36" width="980" x="238" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#28695A;fontSize=16;fontStyle=1;fontFamily=Arial;" value="DIAGRAM 06     •     FR-039 – FR-045     /     BR-021 – BR-024" vertex="1">
+          <mxGeometry height="36" width="940" x="258" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=17;fontStyle=1;strokeWidth=2.5;strokeColor=#674D9A;fontColor=#674D9A;fontFamily=Arial;" value="Administrator" vertex="1">
+          <mxGeometry height="84" width="44" x="70" y="141" as="geometry" />
+        </mxCell>
+        <mxCell id="farmer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=17;fontStyle=1;strokeWidth=2.5;strokeColor=#13745C;fontColor=#13745C;fontFamily=Arial;" value="Farmer" vertex="1">
+          <mxGeometry height="84" width="44" x="70" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="adminFR039" edge="1" parent="1" source="admin" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#674D9A;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR039" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR039" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#674D9A;fillColor=#F3EEFC;fontFamily=Arial;" value="Update reference prices" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="137" as="geometry" />
+        </mxCell>
+        <mxCell id="BR021" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#674D9A;fillColor=#FFFFFF;fontFamily=Arial;" value="Verify market, date and source" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="137" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR039" edge="1" parent="1" source="FR039" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="BR021" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="farmerFR041" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR041" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR041" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Compare market prices" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="247" as="geometry" />
+        </mxCell>
+        <mxCell id="FR040" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Show prices, dates and sources" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="247" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR041" edge="1" parent="1" source="FR041" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="FR040" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="farmerFR042" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR042" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR042" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Get a suggested selling price" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="357" as="geometry" />
+        </mxCell>
+        <mxCell id="BR023" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Add costs and target profit per kg" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="357" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR042" edge="1" parent="1" source="FR042" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="BR023" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="farmerFR044" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR044" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR044" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Estimate net return per market" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="467" as="geometry" />
+        </mxCell>
+        <mxCell id="FR043" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Calculate transport cost" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="467" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR044" edge="1" parent="1" source="FR044" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="FR043" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="farmerFR045" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR045" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR045" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Get a market recommendation" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="577" as="geometry" />
+        </mxCell>
+        <mxCell id="rank" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Rank markets by net return" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="577" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR045" edge="1" parent="1" source="FR045" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="rank" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="farmerBR024" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="BR024" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BR024" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Set the final selling price" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="687" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#28695A;fontSize=20;fontStyle=1;fontFamily=Arial;" value="Estimated net return = sales revenue − distribution costs" vertex="1">
+          <mxGeometry height="36" width="1000" x="228" y="802" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#163342;fontSize=17;fontStyle=0;fontFamily=Arial;" value="Compare the same crop, grade and quantity. Count transport once as part of distribution costs." vertex="1">
+          <mxGeometry height="36" width="1000" x="228" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="note3" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#163342;fontSize=17;fontStyle=0;fontFamily=Arial;" value="The farmer chooses the final selling price. Only administrators can edit reference prices." vertex="1">
+          <mxGeometry height="36" width="1000" x="228" y="894" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

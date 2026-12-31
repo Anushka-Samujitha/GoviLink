@@ -1,0 +1,166 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="4YSqwCy2mgck255pL516" name="Page-1">
+    <mxGraphModel dx="1262" dy="1119" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="1110" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" parent="1" style="rounded=0;strokeColor=#326359;strokeWidth=2;fillColor=#ffffff;locked=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="1070" width="906" x="207" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="title0" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#163342;fontStyle=1;fontSize=30;fontFamily=Arial;" value="GoviLink" vertex="1">
+          <mxGeometry height="34" width="880" x="220" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="title1" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#163342;fontStyle=0;fontSize=18;fontFamily=Arial;" value="Agricultural planning, harvest management and food waste reduction" vertex="1">
+          <mxGeometry height="34" width="880" x="220" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="Farmer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=16;fontStyle=1;strokeWidth=2.5;strokeColor=#13745C;fontColor=#13745C;fontFamily=Arial;" value="Farmer" vertex="1">
+          <mxGeometry height="84" width="44" x="88" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Manage farm profile" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="link1" edge="1" parent="1" source="Farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Plan cultivation" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="link2" edge="1" parent="1" source="Farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Manage harvests" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="link3" edge="1" parent="1" source="Farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Publish harvest listings" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="link4" edge="1" parent="1" source="Farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Manage orders and pre-orders" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="link5" edge="1" parent="1" source="Farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Compare market prices" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="558" as="geometry" />
+        </mxCell>
+        <mxCell id="link6" edge="1" parent="1" source="Farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Request transport" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="link7" edge="1" parent="1" source="Farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc8" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Manage surplus harvests" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="link8" edge="1" parent="1" source="Farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc9" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Find matching factories" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="816" as="geometry" />
+        </mxCell>
+        <mxCell id="link9" edge="1" parent="1" source="Farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Administrator" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=16;fontStyle=1;strokeWidth=2.5;strokeColor=#73569D;fontColor=#73569D;fontFamily=Arial;" value="Administrator" vertex="1">
+          <mxGeometry height="84" width="44" x="88" y="935" as="geometry" />
+        </mxCell>
+        <mxCell id="uc10" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#73569D;fillColor=#F2EDFB;fontFamily=Arial;" value="Manage users and market prices" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="902" as="geometry" />
+        </mxCell>
+        <mxCell id="link10" edge="1" parent="1" source="Administrator" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#73569D;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc11" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#73569D;fillColor=#F2EDFB;fontFamily=Arial;" value="Monitor orders and waste reports" vertex="1">
+          <mxGeometry height="64" width="354" x="259" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="link11" edge="1" parent="1" source="Administrator" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#73569D;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="uc11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Buyer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=16;fontStyle=1;strokeWidth=2.5;strokeColor=#27659B;fontColor=#27659B;fontFamily=Arial;" value="Buyer" vertex="1">
+          <mxGeometry height="84" width="44" x="1208" y="247" as="geometry" />
+        </mxCell>
+        <mxCell id="uc12" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#27659B;fillColor=#EAF3FE;fontFamily=Arial;" value="Browse and search products" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="link12" edge="1" parent="1" source="Buyer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#27659B;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc13" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#27659B;fillColor=#EAF3FE;fontFamily=Arial;" value="Place orders" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="link13" edge="1" parent="1" source="Buyer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#27659B;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc14" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#27659B;fillColor=#EAF3FE;fontFamily=Arial;" value="Pre-order upcoming harvests" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="link14" edge="1" parent="1" source="Buyer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#27659B;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc15" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#27659B;fillColor=#EAF3FE;fontFamily=Arial;" value="Publish product requirements" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="link15" edge="1" parent="1" source="Buyer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#27659B;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Factory" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=16;fontStyle=1;strokeWidth=2.5;strokeColor=#A45618;fontColor=#A45618;fontFamily=Arial;" value="Factory Owner" vertex="1">
+          <mxGeometry height="84" width="44" x="1208" y="548" as="geometry" />
+        </mxCell>
+        <mxCell id="uc16" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#A45618;fillColor=#FFF2DE;fontFamily=Arial;" value="Publish factory requirements" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="link16" edge="1" parent="1" source="Factory" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#A45618;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc17" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#A45618;fillColor=#FFF2DE;fontFamily=Arial;" value="View matching harvests" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="558" as="geometry" />
+        </mxCell>
+        <mxCell id="link17" edge="1" parent="1" source="Factory" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#A45618;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc18" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#A45618;fillColor=#FFF2DE;fontFamily=Arial;" value="Purchase surplus harvests" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="link18" edge="1" parent="1" source="Factory" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#A45618;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Transport" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=16;fontStyle=1;strokeWidth=2.5;strokeColor=#256B80;fontColor=#256B80;fontFamily=Arial;" value="Transport Provider" vertex="1">
+          <mxGeometry height="84" width="44" x="1208" y="849" as="geometry" />
+        </mxCell>
+        <mxCell id="uc19" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#256B80;fillColor=#E5F5F9;fontFamily=Arial;" value="Register vehicles" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="link19" edge="1" parent="1" source="Transport" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#256B80;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc20" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#256B80;fillColor=#E5F5F9;fontFamily=Arial;" value="Update transport charges" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="816" as="geometry" />
+        </mxCell>
+        <mxCell id="link20" edge="1" parent="1" source="Transport" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#256B80;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc21" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#256B80;fillColor=#E5F5F9;fontFamily=Arial;" value="Update vehicle availability" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="902" as="geometry" />
+        </mxCell>
+        <mxCell id="link21" edge="1" parent="1" source="Transport" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#256B80;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc22" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=17;strokeWidth=1.6;fontColor=#163342;strokeColor=#256B80;fillColor=#E5F5F9;fontFamily=Arial;" value="Respond to transport requests" vertex="1">
+          <mxGeometry height="64" width="354" x="707" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="link22" edge="1" parent="1" source="Transport" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#256B80;exitX=0;exitY=0.405;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="uc22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

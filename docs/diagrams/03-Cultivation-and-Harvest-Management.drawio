@@ -1,0 +1,139 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="3OfE91G45NNTcz8VbVlx" name="Page-1">
+    <mxGraphModel dx="2020" dy="1286" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="1310" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" parent="1" style="rounded=0;strokeColor=#35675D;strokeWidth=2;fillColor=#FFFFFF;locked=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry height="1260" width="1048" x="204" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="head" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#163342;fontSize=28;fontStyle=1;fontFamily=Arial;" value="GoviLink   /   Smart cultivation and harvest management" vertex="1">
+          <mxGeometry height="36" width="980" x="238" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#28695A;fontSize=16;fontStyle=1;fontFamily=Arial;" value="DIAGRAM 03     •     FR-007 – FR-017     /     BR-005 – BR-010" vertex="1">
+          <mxGeometry height="36" width="940" x="258" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="farmer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;fontSize=17;fontStyle=1;strokeWidth=2.5;strokeColor=#13745C;fontColor=#13745C;fontFamily=Arial;" value="Farmer" vertex="1">
+          <mxGeometry height="84" width="44" x="70" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-007" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Enter land and soil details" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-007" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-007" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v165" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Check that land area is positive" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR-007" edge="1" parent="1" source="FR-007" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="v165" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-008" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Get crop recommendations" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-008" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-008" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v263" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Apply farm and demand rules" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR-008" edge="1" parent="1" source="FR-008" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="v263" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-010" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Estimate how much to grow" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="323" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-010" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-010" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-009" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Calculate the demand gap" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="323" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR-010" edge="1" parent="1" source="FR-010" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="FR-009" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-011" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="View cultivation calendar" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="421" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-011" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-011" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-012" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Register a cultivation" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-012" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-012" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v557" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Check planting and harvest dates" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR-012" edge="1" parent="1" source="FR-012" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="v557" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-013" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Update cultivation details" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="617" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-013" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-013" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v655" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Verify record ownership" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="617" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR-013" edge="1" parent="1" source="FR-013" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="v655" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-014" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Record expected harvest" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-014" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-014" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v753" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Validate expected quantity" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="715" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR-014" edge="1" parent="1" source="FR-014" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="v753" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-015" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Record actual harvest" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-015" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-015" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v851" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Validate actual quantity" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR-015" edge="1" parent="1" source="FR-015" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="v851" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-016" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Manage production costs" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="911" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-016" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-016" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v949" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#FFFFFF;fontFamily=Arial;" value="Check for negative costs" vertex="1">
+          <mxGeometry height="76" width="336" x="846" y="911" as="geometry" />
+        </mxCell>
+        <mxCell id="relFR-016" edge="1" parent="1" source="FR-016" style="edgeStyle=none;dashed=1;dashPattern=5 4;strokeWidth=1.5;endArrow=open;endFill=0;endSize=10;strokeColor=#163342;fontColor=#163342;fontSize=16;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="v949" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FR-017" parent="1" style="ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;strokeWidth=1.7;fontColor=#163342;strokeColor=#13745C;fillColor=#E6F6EE;fontFamily=Arial;" value="Track harvest status" vertex="1">
+          <mxGeometry height="76" width="336" x="274" y="1009" as="geometry" />
+        </mxCell>
+        <mxCell id="assocFR-017" edge="1" parent="1" source="farmer" style="edgeStyle=none;startArrow=none;endArrow=none;strokeWidth=1.5;strokeColor=#13745C;exitX=1;exitY=0.405;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="FR-017" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#28695A;fontSize=20;fontStyle=1;fontFamily=Arial;" value="Demand gap = expected demand − expected supply" vertex="1">
+          <mxGeometry height="36" width="1000" x="228" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#163342;fontSize=17;fontStyle=0;fontFamily=Arial;" value="Compare quantities for the same crop, region, time period and unit." vertex="1">
+          <mxGeometry height="36" width="1000" x="228" y="1152" as="geometry" />
+        </mxCell>
+        <mxCell id="note3" parent="1" style="text;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#163342;fontSize=16;fontStyle=0;fontFamily=Arial;" value="Farmers can edit only their own records. Harvest quantities and production costs must be zero or greater." vertex="1">
+          <mxGeometry height="36" width="1000" x="228" y="1206" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
